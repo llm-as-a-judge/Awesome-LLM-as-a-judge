@@ -730,6 +730,7 @@ LA, USA, December 10 - 16, 2023* (2023) [[Paper]](https://proceedings.neurips.cc
 
 ## 3 Application
 ### 3.1 Evaluation
+- [FutureAGI](https://github.com/future-agi/future-agi) - Open-source platform to simulate, evaluate, trace, guardrail, route, and optimize LLM and AI agent apps in one feedback loop, so agents don't just get monitored, they self-improve. Self-hostable. Apache-2.0.
 - [FutureAGI ai-evaluation](https://github.com/future-agi/ai-evaluation)
 - [FutureAGI agent-opt](https://github.com/future-agi/agent-opt) - Open-source library for automated optimization of AI agent workflows with evaluation-driven prompt and config tuning, including LLM-as-judge support.
 
