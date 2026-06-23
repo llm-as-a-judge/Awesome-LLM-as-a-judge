@@ -98,6 +98,9 @@ If our survey is useful for your research, please kindly cite our [paper](https:
 
 ## Update
 
+### 06/2026
+- **What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification**. *Preprint* (2026) [[Paper]](https://www.researchgate.net/publication/406952713)
+
 ### 07/2025
 - **Checklist Engineering Empowers Multilingual LLM Judges**. *ArXiv preprint* (2025) [[Paper]](https://arxiv.org/pdf/2507.06774) [[Code]](https://github.com/mghiasvand1/CE-Judge)
 
