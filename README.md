@@ -98,6 +98,9 @@ If our survey is useful for your research, please kindly cite our [paper](https:
 
 ## Update
 
+### 11/2026
+- **Diffusion Large Language Models as Judges: Accuracy, Latency and Biases**. *EACL 2027* [[Paper]](https://arxiv.org/abs/2611.36705) [[Code]](https://github.com/epfl-mints/dllms-as-judges) [[Project]](https://epfl-mints.github.io/dllms-as-judges/)
+
 ### 07/2025
 - **Checklist Engineering Empowers Multilingual LLM Judges**. *ArXiv preprint* (2025) [[Paper]](https://arxiv.org/pdf/2507.06774) [[Code]](https://github.com/mghiasvand1/CE-Judge)
 
