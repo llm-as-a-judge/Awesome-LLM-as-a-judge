@@ -98,6 +98,9 @@ If our survey is useful for your research, please kindly cite our [paper](https:
 
 ## Update
 
+### 07/2026
+- **Inside the Unfair Judge: A Mechanistic Interpretability Account of LLM-as-Judge Bias**. *ArXiv preprint* (2026) [[Paper]](https://arxiv.org/abs/2607.11871)
+
 ### 07/2025
 - **Checklist Engineering Empowers Multilingual LLM Judges**. *ArXiv preprint* (2025) [[Paper]](https://arxiv.org/pdf/2507.06774) [[Code]](https://github.com/mghiasvand1/CE-Judge)
 
